@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-11-28T00:30:02-06:00",
+  "lastUpdated": "2026-11-28T15:41:43-07:00",
   "storiesPublishedAt": "2026-11-27T15:41:13-07:00",
   "market": {
     "sp500": {
-      "price": "7297",
+      "price": "7,297",
       "change": "+1.60%",
       "dir": "up"
     },
     "nasdaq": {
-      "price": "26726",
+      "price": "26,726",
       "change": "+2.60%",
       "dir": "up"
     },
@@ -23,7 +23,7 @@
       "dir": "down"
     },
     "gold": {
-      "price": "$3640",
+      "price": "$3,640",
       "change": "+0.53%",
       "dir": "up"
     },
@@ -73,19 +73,19 @@
   ],
   "sports": [],
   "watchlist": [
-    "Fed's Dec. 9 FOMC decision \u2014 futures pricing ~85-90% odds of a 25 bp hike to 3.75%-4.00% after the hot core PCE print",
-    "Jensen Huang's closed-door House testimony \u2014 Tue., Dec. 1, with GC Tim Teter following Dec. 2",
-    "Nov. nonfarm payrolls, Fri., Dec. 4, 8:30 AM ET \u2014 last major data point before the Fed's blackout lifts",
-    "Cyber Monday, Dec. 1 \u2014 Adobe forecasts $15.1B in online sales, +6.2% YoY, next read on consumer resilience",
+    "Fed's Dec. 9 FOMC decision — futures pricing ~85-90% odds of a 25 bp hike to 3.75%-4.00% after the hot core PCE print",
+    "Jensen Huang's closed-door House testimony — Tue., Dec. 1, with GC Tim Teter following Dec. 2",
+    "Nov. nonfarm payrolls, Fri., Dec. 4, 8:30 AM ET — last major data point before the Fed's blackout lifts",
+    "Cyber Monday, Dec. 1 — Adobe forecasts $15.1B in online sales, +6.2% YoY, next read on consumer resilience",
     "10-year Treasury yield near 4.94% heading into the Fed's pre-meeting blackout period"
   ],
   "deepDive": {
-    "title": "Why a 25 bp Rate Surprise Can Swing a Trillion-Dollar Stock by Double Digits",
+    "title": "Where That '85-90% Odds of a Hike' Number Actually Comes From",
     "content": [
-      "This week gave finance students a clean, almost laboratory-grade example of duration risk in equities. Tuesday's hotter-than-expected core PCE print sent Nvidia swinging from an 8% intraday drop to a 4% close in a single session, then today's Black Friday rally helped pull the Nasdaq 100 back up 2.60% as the stock bounced alongside its peers. Nvidia's actual business \u2014 its chip roadmap, its customer backlog, its margins \u2014 did not change meaningfully between Tuesday and today. What moved was the market's estimate of the discount rate used to value Nvidia's future cash flows, and that single variable explains more of this week's double-digit swings than any headline about the company itself.",
-      "Every stock's price is, in theory, the present value of its future cash flows discounted back at a rate built from the risk-free Treasury yield plus an equity risk premium. A company like Nvidia derives most of its valuation from profits expected five, ten, even fifteen years out, which makes it behave like a long-duration bond: a small rise in the discount rate shrinks the present value of those distant cash flows by far more than it shrinks the value of a utility or consumer-staples stock earning steady cash today. When the 10-year Treasury yield pushed toward 4.94% this week on hardening Fed hike odds, that single number mechanically lowered the fair value of every far-out AI cash flow in the market at once.",
-      "Most people treat this as abstract until they see the historical parallel: in 2022, as the Fed hiked 525 basis points in the fastest tightening cycle in four decades, the Nasdaq fell roughly 33% while high-duration, cash-burning growth names like those in the ARK Innovation ETF fell closer to 67%, more than double the index. The gap wasn't about worse businesses; it was duration mismatch, compounded by multiple compression, as investors paid less for every dollar of future earnings. That's the same lens Bank of America analyst Vivek Arya applied this month, calling Nvidia's roughly 10-times forward earnings multiple a 'generational low' \u2014 a statement about how much the market has already repriced for rate risk, not about the chip business deteriorating.",
-      "That framework is exactly what to carry into the next two weeks. The December 4 jobs report and the December 9 FOMC decision are the next two data points that can move the discount rate itself, not just sentiment, and futures already price roughly 85-90% odds of a quarter-point hike to 3.75%-4.00%. A hotter payrolls number would likely push yields higher and squeeze long-duration names like Nvidia again, even if today's rebound continues into next week; a softer number could ease hike odds and let growth stocks extend today's bounce. The 10-year yield, not the daily stock tape, is the variable actually transmitting this macro calendar into equity valuations."
+      "Every story in this week's brief leans on one number: futures markets pricing roughly 85-90% odds of a 25 bp hike to 3.75%-4.00% on December 9. It reads like a poll of trader sentiment, but no one is surveyed. The figure is extracted mechanically from the price of a single exchange-traded contract, the 30-Day Fed Funds futures that trade on the CME. Understanding how that extraction works explains why the number can hold steady through a day like Black Friday's 1.60% S&P rally even as it will likely jump or collapse the instant December 4's payrolls report lands, days before the Fed even meets.",
+      "A Fed funds futures contract settles at 100 minus the average effective federal funds rate realized over its contract month, so its price is a direct, dollar-denominated bet on where the rate will actually sit. The CME FedWatch Tool works backward from that price: it takes the contract price for the December meeting month, subtracts the current effective rate, and divides by the size of the possible rate move (25 bps) to back out an implied probability of a hike versus a hold. If the December contract is pricing an average rate consistent with roughly 3.70%-3.75% for the month blended across pre- and post-meeting days, FedWatch solves for the mix of hike-probability and hold-probability that would produce exactly that blended average, landing on the 85-90% figure quoted all week.",
+      "What most people miss is that this is a risk-neutral probability, not a literal forecast of what traders believe will happen. It's a probability-weighted average implied by where contracts clear, and it embeds a small term premium and liquidity discount that can make it diverge from true expected odds, particularly in thinly traded December contracts around a holiday week. The clearest historical lesson is December 2018: futures priced roughly even odds of a fourth consecutive hike that year, the Fed delivered it anyway as stocks were already sliding, and the mismatch between a 'close to certain' market read and the actual policy reaction helped trigger the sharpest December selloff since the Depression. Priced certainty and delivered certainty are not the same thing.",
+      "That gap is exactly the risk sitting under this week's 85-90% figure. The number held through today's rally because Black Friday's thin-volume bounce in Nvidia and other mega-caps doesn't touch the Fed funds futures curve at all; only new information about the path of actual rates moves that contract. December 4's payrolls print is the next scheduled input: a hot number would push the implied probability toward certainty and likely drag the 10-year yield up with it, while a soft one could knock odds back toward 70% and give Monday's rally room to extend. Watching the futures-implied number shift after that release, rather than the index tape, is the more direct way to see the Fed's actual reaction function in real time."
     ]
   }
 }
