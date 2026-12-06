@@ -660,9 +660,14 @@ if (payload.textContent.trim()) {
       setTimeout(() => { if (pendingResolve === resolve) { pendingResolve = null; resolve(null); } }, 30000);
     });
   }
-  function boundedHistory() {
+  // The relay caps each turn at 2,000 chars and the whole body at 8 KB of UTF-8 (not
+  // characters), with up to 2 KB reserved for the Turnstile token. Trim whole pairs until
+  // message + history fit in bytes, so non-ASCII text or a long answer cannot wedge the chat.
+  const MAX_TURN_CHARS = 2000, MAX_BODY_BYTES = 8192 - 2048 - 256, utf8 = new TextEncoder();
+  function boundedHistory(message) {
     const h = history.slice(-MAX_HISTORY_TURNS); let total = h.reduce((n, t) => n + t.content.length, 0);
-    while (h.length && total > MAX_HISTORY_CHARS) { for (let i = 0; i < 2 && h.length; i++) total -= h.shift().content.length; }
+    const bytes = () => utf8.encode(JSON.stringify({ message, history: h })).length;
+    while (h.length && (total > MAX_HISTORY_CHARS || bytes() > MAX_BODY_BYTES)) { for (let i = 0; i < 2 && h.length; i++) total -= h.shift().content.length; }
     return h;
   }
 
@@ -679,7 +684,7 @@ if (payload.textContent.trim()) {
       const token = await getToken();
       if (!token) return fail("Bot check did not complete. Please try again.");
       a.t.textContent = "";
-      const body = { message, history: boundedHistory(), turnstile: token };
+      const body = { message, history: boundedHistory(message), turnstile: token };
       if (MODE.datasets) body.datasets = MODE.datasets;
       if (focus) body.focus = focus;
       const r = await fetch(RELAY_ORIGIN + "/chat/stream", {
@@ -709,7 +714,7 @@ if (payload.textContent.trim()) {
       if (failed) return;
       if (!completed) return fail("Connection ended before the answer finished. Please try again.");
       if (!answer) return fail("The assistant returned no answer. Please try again.");
-      history.push({ role: "user", content: message }, { role: "assistant", content: answer });
+      history.push({ role: "user", content: message }, { role: "assistant", content: answer.slice(0, MAX_TURN_CHARS) });
       while (history.length > MAX_HISTORY_TURNS) history.shift();
     } catch {
       fail("Connection lost."); checkHealth();
