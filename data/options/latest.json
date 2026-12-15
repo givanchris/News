@@ -1,133 +1,133 @@
 {
-  "as_of": "2026-12-15T07:15:45-07:00",
+  "as_of": "2026-12-15T08:15:45-07:00",
   "is_mock": false,
   "market": {
     "vix": {
-      "value": 23.5,
-      "change": -1.11,
-      "change_pct": -4.51
+      "value": 24.43,
+      "change": -0.18,
+      "change_pct": -0.73
     },
     "vix_term_structure": [
       {
         "label": "VIX9D",
-        "value": 25.27
+        "value": 24.63
       },
       {
         "label": "VIX",
-        "value": 23.5
+        "value": 24.43
       },
       {
         "label": "VIX3M",
-        "value": 25.06
+        "value": 25.11
       },
       {
         "label": "VIX6M",
-        "value": 25.54
+        "value": 25.56
       }
     ],
     "indices": [
       {
         "ticker": "SPY",
         "name": "S&P 500",
-        "price": 697.43,
-        "change": -7.86,
-        "change_pct": -1.11,
-        "pc_volume": 0.7345,
+        "price": 694.8,
+        "change": -2.63,
+        "change_pct": -0.38,
+        "pc_volume": 1.2775,
         "pc_oi": 0.6964,
-        "sentiment": "bullish"
+        "sentiment": "bearish"
       },
       {
         "ticker": "QQQ",
         "name": "Nasdaq 100",
-        "price": 631.8,
-        "change": -8.77,
-        "change_pct": -1.37,
-        "pc_volume": 2.2279,
+        "price": 631.48,
+        "change": -0.32,
+        "change_pct": -0.05,
+        "pc_volume": 1.3346,
         "pc_oi": 1.4094,
         "sentiment": "bearish"
       },
       {
         "ticker": "IWM",
         "name": "Russell 2000",
-        "price": 260.92,
-        "change": -2.33,
-        "change_pct": -0.89,
-        "pc_volume": 3.7443,
+        "price": 259.14,
+        "change": -1.78,
+        "change_pct": -0.68,
+        "pc_volume": 2.0867,
         "pc_oi": 1.343,
         "sentiment": "bearish"
       }
     ],
-    "regime": "risk-on",
-    "regime_summary": "SPY P/C 0.73 bullish \u00b7 VIX 23.5 moderate."
+    "regime": "risk-off",
+    "regime_summary": "SPY P/C 1.28 bearish \u00b7 VIX 24.4 moderate."
   },
   "sectors": [
     {
       "ticker": "XLK",
       "name": "Technology",
-      "pc_volume": 1.0096,
+      "pc_volume": 1.447,
       "iv_rank": null,
-      "sentiment": "neutral"
+      "sentiment": "bearish"
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "pc_volume": 9.806,
+      "pc_volume": 13.1383,
       "iv_rank": null,
       "sentiment": "bearish"
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "pc_volume": 0.6015,
+      "pc_volume": 0.3943,
       "iv_rank": null,
       "sentiment": "bullish"
     },
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "pc_volume": 0.8141,
+      "pc_volume": 0.709,
       "iv_rank": null,
-      "sentiment": "neutral"
+      "sentiment": "bullish"
     },
     {
       "ticker": "XLY",
       "name": "Consumer Disc.",
-      "pc_volume": 1.8455,
+      "pc_volume": 1.9274,
       "iv_rank": null,
       "sentiment": "bearish"
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "pc_volume": 3.4481,
+      "pc_volume": 11.5467,
       "iv_rank": null,
       "sentiment": "bearish"
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "pc_volume": 1.5362,
+      "pc_volume": 1.3839,
       "iv_rank": null,
       "sentiment": "bearish"
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "pc_volume": 4.3676,
+      "pc_volume": 8.4163,
       "iv_rank": null,
       "sentiment": "bearish"
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "pc_volume": 0.2989,
+      "pc_volume": 0.2951,
       "iv_rank": null,
       "sentiment": "bullish"
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "pc_volume": 0.4545,
+      "pc_volume": 0.4725,
       "iv_rank": null,
       "sentiment": "bullish"
     }
@@ -136,172 +136,172 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 332.67,
-      "change": -5.98,
-      "change_pct": -1.77,
-      "volume": 46720200,
-      "pc_volume_ratio": 3.6461,
+      "price": 329.71,
+      "change": -2.96,
+      "change_pct": -0.89,
+      "volume": 6194217,
+      "pc_volume_ratio": 2.1144,
       "pc_oi_ratio": 1.1097,
-      "iv_atm": 32.07,
-      "iv_rank": 16.0,
-      "iv_percentile": 95.7,
-      "skew_25d": 18.55,
+      "iv_atm": 27.95,
+      "iv_rank": 13.9,
+      "iv_percentile": 92.9,
+      "skew_25d": 8.89,
       "unusual_activity": true,
       "sentiment": "bearish",
-      "sentiment_reason": "P/C volume 3.65 above the 1.20 bearish threshold \u00b7 IV rank 16 low (complacency)."
+      "sentiment_reason": "P/C volume 2.11 above the 1.20 bearish threshold \u00b7 IV rank 14 low (complacency)."
     },
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 362.57,
-      "change": 13.4,
-      "change_pct": 3.84,
-      "volume": 44043600,
-      "pc_volume_ratio": 1.3707,
+      "price": 371.5,
+      "change": 8.93,
+      "change_pct": 2.46,
+      "volume": 11178123,
+      "pc_volume_ratio": 0.4598,
       "pc_oi_ratio": 0.9032,
-      "iv_atm": 65.74,
-      "iv_rank": 24.5,
-      "iv_percentile": 98.6,
-      "skew_25d": -27.42,
+      "iv_atm": 53.37,
+      "iv_rank": 19.9,
+      "iv_percentile": 97.2,
+      "skew_25d": -2.69,
       "unusual_activity": true,
-      "sentiment": "bearish",
-      "sentiment_reason": "P/C volume 1.37 above the 1.20 bearish threshold \u00b7 IV rank 25 low (complacency)."
+      "sentiment": "bullish",
+      "sentiment_reason": "P/C volume 0.46 below the 0.80 bullish threshold \u00b7 IV rank 20 low (complacency)."
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 123.62,
-      "change": -3.91,
+      "price": 119.83,
+      "change": -3.79,
       "change_pct": -3.07,
-      "volume": 211739500,
-      "pc_volume_ratio": 1.0783,
+      "volume": 66318509,
+      "pc_volume_ratio": 0.8136,
       "pc_oi_ratio": 0.6651,
-      "iv_atm": 66.06,
-      "iv_rank": 31.6,
+      "iv_atm": 67.19,
+      "iv_rank": 32.1,
       "iv_percentile": 96.5,
-      "skew_25d": 2.34,
+      "skew_25d": -28.52,
       "unusual_activity": true,
       "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 1.08 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 32 moderate."
+      "sentiment_reason": "P/C volume 0.81 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 32 moderate."
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 428.19,
-      "change": -11.72,
-      "change_pct": -2.66,
-      "volume": 27078700,
-      "pc_volume_ratio": 0.9301,
+      "price": 430.25,
+      "change": 2.06,
+      "change_pct": 0.48,
+      "volume": 4484493,
+      "pc_volume_ratio": 0.9409,
       "pc_oi_ratio": 0.336,
-      "iv_atm": 51.5,
-      "iv_rank": 31.5,
-      "iv_percentile": 98.6,
-      "skew_25d": 7.47,
+      "iv_atm": 41.91,
+      "iv_rank": 25.7,
+      "iv_percentile": 95.7,
+      "skew_25d": 0.68,
       "unusual_activity": true,
       "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 0.93 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 32 moderate."
+      "sentiment_reason": "P/C volume 0.94 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 26 low (complacency)."
     },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 659.14,
-      "change": -28.2,
-      "change_pct": -4.1,
-      "volume": 16369000,
-      "pc_volume_ratio": 1.0305,
+      "price": 665.08,
+      "change": 5.93,
+      "change_pct": 0.9,
+      "volume": 3025987,
+      "pc_volume_ratio": 0.4135,
       "pc_oi_ratio": 0.5059,
-      "iv_atm": 55.99,
-      "iv_rank": 41.9,
-      "iv_percentile": 97.9,
-      "skew_25d": -14.58,
+      "iv_atm": 46.7,
+      "iv_rank": 34.9,
+      "iv_percentile": 95.0,
+      "skew_25d": 4.0,
       "unusual_activity": true,
-      "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 1.03 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 42 moderate."
+      "sentiment": "bullish",
+      "sentiment_reason": "P/C volume 0.41 below the 0.80 bullish threshold \u00b7 IV rank 35 moderate."
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 266.59,
-      "change": -2.26,
-      "change_pct": -0.84,
-      "volume": 33448600,
-      "pc_volume_ratio": 1.0861,
+      "price": 266.01,
+      "change": -0.58,
+      "change_pct": -0.22,
+      "volume": 3726180,
+      "pc_volume_ratio": 1.3758,
       "pc_oi_ratio": 0.5449,
-      "iv_atm": 71.19,
-      "iv_rank": 63.3,
-      "iv_percentile": 99.3,
-      "skew_25d": -1.32,
+      "iv_atm": 42.49,
+      "iv_rank": 37.8,
+      "iv_percentile": 96.5,
+      "skew_25d": 1.37,
       "unusual_activity": true,
-      "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 1.09 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 63 moderate."
+      "sentiment": "bearish",
+      "sentiment_reason": "P/C volume 1.38 above the 1.20 bearish threshold \u00b7 IV rank 38 moderate."
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 253.28,
-      "change": 0.89,
-      "change_pct": 0.35,
-      "volume": 38298400,
-      "pc_volume_ratio": 1.6168,
+      "price": 253.73,
+      "change": 0.45,
+      "change_pct": 0.18,
+      "volume": 6520138,
+      "pc_volume_ratio": 0.8255,
       "pc_oi_ratio": 0.7203,
-      "iv_atm": 61.51,
-      "iv_rank": 30.9,
-      "iv_percentile": 99.3,
-      "skew_25d": 0.34,
+      "iv_atm": 42.1,
+      "iv_rank": 21.2,
+      "iv_percentile": 96.5,
+      "skew_25d": 3.22,
       "unusual_activity": true,
-      "sentiment": "bearish",
-      "sentiment_reason": "P/C volume 1.62 above the 1.20 bearish threshold \u00b7 IV rank 31 moderate."
+      "sentiment": "neutral",
+      "sentiment_reason": "P/C volume 0.83 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 21 low (complacency)."
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 408.5,
-      "change": -11.78,
-      "change_pct": -2.8,
-      "volume": 22492400,
-      "pc_volume_ratio": 1.128,
+      "price": 404.0,
+      "change": -4.5,
+      "change_pct": -1.1,
+      "volume": 5128712,
+      "pc_volume_ratio": 0.7995,
       "pc_oi_ratio": 0.7897,
-      "iv_atm": 98.83,
-      "iv_rank": 15.9,
-      "iv_percentile": 97.9,
-      "skew_25d": -8.03,
+      "iv_atm": 82.91,
+      "iv_rank": 13.4,
+      "iv_percentile": 92.9,
+      "skew_25d": -8.97,
       "unusual_activity": true,
-      "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 1.13 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 16 low (complacency)."
+      "sentiment": "bullish",
+      "sentiment_reason": "P/C volume 0.80 below the 0.80 bullish threshold \u00b7 IV rank 13 low (complacency)."
     },
     {
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
-      "price": 294.09,
-      "change": -8.81,
-      "change_pct": -2.91,
-      "volume": 13948700,
-      "pc_volume_ratio": 1.1575,
+      "price": 290.8,
+      "change": -3.29,
+      "change_pct": -1.12,
+      "volume": 1753287,
+      "pc_volume_ratio": 1.7936,
       "pc_oi_ratio": 0.8637,
-      "iv_atm": 0.39,
-      "iv_rank": 0.2,
-      "iv_percentile": 43.3,
-      "skew_25d": 0.0,
+      "iv_atm": 39.48,
+      "iv_rank": 17.6,
+      "iv_percentile": 97.9,
+      "skew_25d": 1.56,
       "unusual_activity": true,
-      "sentiment": "neutral",
-      "sentiment_reason": "P/C volume 1.16 in the neutral zone (0.80\u20131.20) \u00b7 IV rank 0 low (complacency)."
+      "sentiment": "bearish",
+      "sentiment_reason": "P/C volume 1.79 above the 1.20 bearish threshold \u00b7 IV rank 18 low (complacency)."
     },
     {
       "ticker": "GS",
       "name": "Goldman Sachs Group, Inc. (The)",
-      "price": 778.32,
-      "change": -14.21,
-      "change_pct": -1.79,
-      "volume": 1781100,
-      "pc_volume_ratio": 0.5192,
+      "price": 772.14,
+      "change": -6.18,
+      "change_pct": -0.79,
+      "volume": 279474,
+      "pc_volume_ratio": 0.3654,
       "pc_oi_ratio": 0.8997,
-      "iv_atm": 0.39,
-      "iv_rank": 0.2,
-      "iv_percentile": 53.9,
-      "skew_25d": 0.0,
+      "iv_atm": 45.11,
+      "iv_rank": 25.3,
+      "iv_percentile": 95.7,
+      "skew_25d": 2.9,
       "unusual_activity": true,
       "sentiment": "bullish",
-      "sentiment_reason": "P/C volume 0.52 below the 0.80 bullish threshold \u00b7 IV rank 0 low (complacency)."
+      "sentiment_reason": "P/C volume 0.37 below the 0.80 bullish threshold \u00b7 IV rank 25 low (complacency)."
     }
   ]
 }
