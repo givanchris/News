@@ -1,85 +1,61 @@
 {
-  "lastUpdated": "2026-12-28T17:30:02-06:00",
-  "storiesPublishedAt": "2026-12-27T16:31:00-07:00",
+  "lastUpdated": "2026-12-28T16:30:35-07:00",
+  "storiesPublishedAt": "2026-12-28T16:30:35-07:00",
   "market": {
-    "sp500": {
-      "price": "7419",
-      "change": "-0.16%",
-      "dir": "down"
-    },
-    "nasdaq": {
-      "price": "27925",
-      "change": "-0.28%",
-      "dir": "down"
-    },
-    "yield": {
-      "price": "5.04%",
-      "change": "+1 bps",
-      "dir": "down"
-    },
-    "wti": {
-      "price": "$80",
-      "change": "-1.12%",
-      "dir": "down"
-    },
-    "gold": {
-      "price": "$3610",
-      "change": "-0.51%",
-      "dir": "down"
-    },
-    "dxy": {
-      "price": "106.42",
-      "change": "+0.14%",
-      "dir": "up"
-    }
+    "sp500": { "price": "7,419", "change": "-0.16%", "dir": "down" },
+    "nasdaq": { "price": "27,925", "change": "-0.28%", "dir": "down" },
+    "yield": { "price": "5.04%", "change": "+1 bps", "dir": "down" },
+    "wti": { "price": "$80", "change": "-1.12%", "dir": "down" },
+    "gold": { "price": "$3,610", "change": "-0.51%", "dir": "down" },
+    "dxy": { "price": "106.42", "change": "+0.14%", "dir": "up" }
   },
   "stories": [
     {
       "cat": "CENTRAL BANKS",
-      "headline": "FED JANUARY HIKE ODDS SURGE TO 85% AFTER HOTTEST CORE PCE READING SINCE 2023",
-      "body": "Core PCE, the Fed's preferred inflation gauge, rose 3.4% year-over-year in November, up from 3.3% in October and the fastest pace since 2023; CME FedWatch and Kalshi's Fed-decision market have since repriced the January 27 meeting to roughly 85% odds of a quarter-point hike, up sharply from the 66-68% this brief tracked right after December's hike, with headline PCE still elevated at 3.8%.",
-      "explain": "Core PCE strips out food and energy and continuously re-weights its basket to capture how consumers substitute between goods as relative prices shift, which is exactly why the Fed targets it over CPI \u2014 it's a cleaner read on persistent price pressure than a one-off spike. A 0.1-point acceleration sounds small, but because it landed above the trend the Fed needs to justify a pause, it mechanically pushes the probability-weighted path priced into Fed-decision markets; watch whether December's CPI print due before the January meeting confirms or undercuts this PCE-driven repricing, since the Fed has publicly committed to targeting PCE and has little room to wave the reading away."
-    },
-    {
-      "cat": "GEOPOLITICS",
-      "headline": "RUSSIA-UKRAINE HOLIDAY CEASEFIRES ROLL TOWARD JANUARY 8 AS BLACK SEA COVERAGE STAYS DISPUTED",
-      "body": "The Christmas truce has given way to a second 48-hour pause ahead of New Year's, with Russia and Ukraine committed to three separate holiday ceasefire windows running through January 8, even as Moscow and Kyiv continue to disagree over whether the pause covers Black Sea shipping lanes, with the Kremlin saying coverage is conditional on Ukraine not striking there.",
-      "explain": "Energy and grain-shipping risk premiums are priced off the probability of disruption to actual cargo movement, not off truce announcements, so a Black Sea carve-out that depends on one side's battlefield restraint keeps war-risk insurance elevated even while a land ceasefire technically holds. The real test for markets is whether three back-to-back truces become a de facto multi-week lull \u2014 that would be the first sustained reduction in Black Sea shipping risk since the conflict's maritime escalation this year, and it matters far more for wheat and tanker-insurance pricing than any single 48-hour pause."
+      "headline": "FED JANUARY HIKE ODDS CLIMB TOWARD 88% AS PREDICTION MARKETS OUTPACE CME FEDWATCH",
+      "body": "With November core PCE locked in at 3.4% year-over-year — the hottest since 2023 — Kalshi now prices an 88% chance of a quarter-point hike at the January 27 FOMC meeting and Polymarket shows 87.5%, both running ahead of CME FedWatch's roughly 85%, as traders await the December CPI print due the week before the decision.",
+      "explain": "The gap between Kalshi/Polymarket and CME FedWatch reflects different mechanics: FedWatch backs out odds from fed funds futures pricing, while Kalshi and Polymarket are event-contract markets where traders directly bet on the FOMC statement's outcome, so the two can diverge when positioning in rates futures lags fresh data. Because core PCE is the Fed's explicitly targeted gauge, Chair Warsh has little room to dismiss the 3.4% reading as noise, which is why all three venues have drifted the same direction since the release rather than offsetting each other. December CPI, landing just before the meeting, is the next catalyst that could either cement the hike as a near-certainty or reopen the debate about a pause."
     },
     {
       "cat": "COMMODITIES",
-      "headline": "STRAIT OF HORMUZ RISK PREMIUM PERSISTS AS OIL HOLDS IN A LOW-$80S TO LOW-$90S BAND",
-      "body": "Tanker strikes in the Strait of Hormuz continue intermittently even as U.S. officials maintain flow-restoration claims near 80% of normal, keeping crude range-bound rather than spiking \u2014 prices have traded from the low $80s to roughly $91 over the past week depending on the headline, with Brent easing to around $90.65 after President Trump said there was no immediate plan for further action against Iran.",
-      "explain": "The market prices a probability-weighted expected disruption to actual barrels shipped, not the raw count of attack headlines, which is why statements about restored flow or de-escalation can pull oil lower even as individual strikes continue. Watch war-risk insurance premiums and actual transit volumes through the strait as the real leading indicator \u2014 those reflect what shippers and insurers believe will happen to cargo, while headline attack counts mostly move sentiment for a session or two before fading."
+      "headline": "WTI SLIDES TOWARD $80 AS 2027 OVERSUPPLY FEARS OUTWEIGH STRAIT OF HORMUZ RISK PREMIUM",
+      "body": "WTI fell 1.12% to roughly $80 a barrel even as tanker attacks in the Strait of Hormuz and Houthi strikes on Saudi oil facilities continue, with crude having touched four-month lows last week on expectations of a 2027 global supply glut; oil is still up more than 40% on the year despite the recent pullback.",
+      "explain": "Oil's price is a net of two offsetting forces: a geopolitical risk premium priced off the probability-weighted chance that an attack actually disrupts shipped barrels, and a fundamentals discount priced off expected 2027 supply growth from OPEC+ unwinding cuts and non-OPEC producers ramping output. Right now the fundamentals side is winning — forecasters see global supply outgrowing demand next year — which is why the headline price keeps drifting lower even as individual attacks keep happening. Watch EIA weekly inventory builds and OPEC+'s next production decision as the cleaner signal of which force dominates, since attack headlines alone have stopped moving the tape much past a session or two."
+    },
+    {
+      "cat": "GEOPOLITICS",
+      "headline": "RUSSIA-UKRAINE HOLIDAY CEASEFIRES HOLD TOWARD JANUARY 8 AS BLACK SEA COVERAGE STAYS DISPUTED",
+      "body": "The three staggered 48-hour holiday ceasefires covering Christmas and New Year's continue to roll forward toward their January 8 end date, with Moscow and Kyiv still disagreeing over whether the pause extends to Black Sea shipping lanes, which the Kremlin says depends on Ukraine not striking there.",
+      "explain": "War-risk insurance and grain-shipping premiums are priced off the probability that cargo movement is actually disrupted, not off truce announcements, so a Black Sea carve-out that hinges on one side's battlefield restraint keeps those premiums elevated even while a land-based pause technically holds. The real test for markets is whether three consecutive truces harden into a multi-week lull in Black Sea risk specifically — that would be the first sustained de-escalation in maritime risk since the war's naval escalation, and it would matter far more for wheat and tanker-insurance pricing than the land ceasefire itself."
     },
     {
       "cat": "MACRO",
-      "headline": "HOLIDAY RETAIL SEASON ON TRACK FOR BEST SINCE 2022 AS SPENDING TRACKERS CONFIRM STRONG DECEMBER",
-      "body": "Mastercard SpendingPulse and Visa data through Christmas point to holiday retail sales up roughly 5-5.7% year-over-year, with online sales up nearly 10%, keeping the National Retail Federation's October forecast of 4.2% growth to about $1.013 trillion for November-December combined within reach.",
-      "explain": "Strong consumer spending into a hawkish Fed backdrop cuts both ways: it supports the soft-landing narrative markets want, but it also hands Chair Warsh's Fed cover to keep hiking, since durable services-driven spending feeds directly into the sticky core-services components that just pushed core PCE to 3.4%. The final NRF tally and January retail-sales report, once adjusted for inflation, will show whether real (volume) spending growth matches the nominal, credit-card-reported numbers or whether some of this gain is just higher prices passing through."
+      "headline": "HOLIDAY RETAIL SEASON TRACKS TOWARD BEST SINCE 2022 AS DECEMBER SPENDING DATA CONFIRMS STRENGTH",
+      "body": "Mastercard SpendingPulse and Visa tracking data through the holiday weekend point to retail sales up roughly 5-5.7% year-over-year, with online sales up nearly 10%, keeping the National Retail Federation's forecast of 4.2% growth to about $1.013 trillion for November-December combined on pace.",
+      "explain": "Strong consumer spending cuts both ways for markets: it supports the soft-landing narrative investors want, but durable, services-driven spending also feeds directly into the sticky core-services components that just pushed core PCE to 3.4% — handing Chair Warsh's Fed more justification to hike in January rather than pause. The final NRF tally and January retail-sales report, once adjusted for inflation, will reveal whether real (volume) spending growth matches these nominal, card-based numbers or whether a chunk of the reported gain is simply higher prices passing through to consumers."
     },
     {
       "cat": "EARNINGS",
-      "headline": "ANTHROPIC'S NEXT LOCKUP UNLOCKS \u2014 UP TO 706 MILLION MORE SHARES \u2014 LOOM IN JANUARY AND FEBRUARY",
-      "body": "After its roughly 303-million-share unlock and Nasdaq-100 debut in mid-December, Anthropic faces two more scheduled lockup expirations \u2014 up to 353 million shares on January 19 and another up to 353 million on February 2 \u2014 putting close to 1 billion additional shares within reach of the market inside six weeks, with a further tranche tied to its upcoming earnings report.",
-      "explain": "One JPMorgan estimate pegs roughly 13 newly unlocked shares for every 1 share index funds were mechanically required to buy on Nasdaq-100 inclusion, so the one-time, price-insensitive buying that cushioned the first unlock is far smaller than the insider supply still coming. Whether the stock absorbs these unlocks without a sustained drawdown depends on how much of that newly tradable stock actually gets sold versus held by large anchor investors like Amazon, Google and Nvidia \u2014 a real test of investor conviction, unlike index-fund buying that happens regardless of anyone's view on valuation."
+      "headline": "ANTHROPIC'S JANUARY 5 UNLOCK OPENS A STRING OF THREE LOCKUP EXPIRATIONS THROUGH FEBRUARY",
+      "body": "Up to 303 million Anthropic shares — 174 million Class A and 129 million Class N — become eligible for sale on January 5, the first of three scheduled releases that continue with up to 353 million shares on January 19 and another 353 million on February 2, putting roughly 1 billion additional shares within reach of the market inside five weeks.",
+      "explain": "Each lockup date adds price-insensitive potential supply without the offsetting mechanical demand that came from December's Nasdaq-100 index-fund buying on inclusion, so whether the stock absorbs these releases depends on real investor conviction rather than passive flows. December's first 303-million-share unlock cleared without a selloff, a signal that large anchor holders like Amazon, Google and Nvidia are choosing to hold rather than sell — the January 5, January 19 and February 2 dates will test whether that restraint continues as cumulative unlocked supply roughly triples. The more consequential event still looms after Anthropic's first earnings report as a public company, when roughly 1.7 billion additional shares become eligible."
     }
   ],
   "sports": [],
   "watchlist": [
-    "FOMC meets January 27, 2027 \u2014 CME FedWatch and Kalshi pricing roughly 85% odds of a 25bp hike after November core PCE hit 3.4%, the hottest since 2023",
-    "December CPI, due before the January FOMC meeting \u2014 watch whether it confirms or undercuts the PCE-driven repricing of hike odds",
-    "Russia-Ukraine holiday ceasefires run in 48-hour windows through January 8 \u2014 Black Sea coverage remains disputed between Moscow and Kyiv",
-    "Anthropic's next lockup releases \u2014 up to 353 million shares January 19 and another up to 353 million February 2, after December's 303-million-share unlock",
-    "Strait of Hormuz tanker attacks continue \u2014 watch war-risk insurance premiums and transit volumes as the real disruption signal"
+    "FOMC meets January 26-27, 2027 — Kalshi 88% and Polymarket 87.5% odds of a 25bp hike, both above CME FedWatch's roughly 85%, after November core PCE hit 3.4%",
+    "December CPI, due the week before the January FOMC meeting — watch whether it confirms or undercuts the PCE-driven repricing of hike odds",
+    "Anthropic's string of lockup expirations — up to 303 million shares January 5, 353 million January 19, and 353 million February 2",
+    "Russia-Ukraine holiday ceasefires run in 48-hour windows through January 8 — Black Sea coverage remains disputed between Moscow and Kyiv",
+    "Oil's tug-of-war between Hormuz risk premium and 2027 oversupply fears — watch EIA inventory data and OPEC+'s next production decision"
   ],
   "deepDive": {
-    "title": "Why the Fed Targets PCE, Not CPI \u2014 And What Chain-Weighting Actually Measures",
+    "title": "Risk Premium vs. Fundamentals: Why Oil Fell Even as Hormuz Attacks Continue",
     "content": [
-      "Today's lead story turns on a single data point: core PCE inflation accelerating to 3.4% in November, the fastest pace since 2023, which by itself pushed Fed-decision markets from roughly two-thirds odds of a January hike to about 85%. That reaction makes sense only once you understand why the Fed anchors its 2% target to PCE rather than the more widely quoted CPI \u2014 the two gauges track the same economy but are built differently, cover different baskets, and routinely diverge by several tenths of a point. When a single release moves rate odds by nearly 20 percentage points, it's worth knowing exactly what that release measures and why the Fed trusts it more than the number most people see on the news.",
-      "CPI surveys a fixed basket of goods households are assumed to keep buying in roughly constant proportions, which overstates inflation when prices rise unevenly, because real consumers shift away from items that get pricier. PCE instead uses chain-weighting: it continuously re-estimates the basket using actual, current spending patterns drawn from business surveys and GDP accounts, so when beef prices spike and people buy more chicken, PCE captures that substitution while CPI's fixed weights don't update for years. PCE also covers a broader scope \u2014 third-party payments like employer-sponsored health insurance and Medicare are counted even though the household itself doesn't write the check \u2014 which is one reason PCE inflation typically runs cooler than CPI by several tenths of a percentage point in most months.",
-      "What most people miss is that this isn't just an academic preference \u2014 the gap between the two gauges has repeatedly determined whether the Fed moved early or late. In 2021-2022, CPI's heavier weighting toward owners' equivalent rent and its slower substitution adjustment made it run hotter than PCE for months, feeding a public narrative of runaway inflation even as the Fed's own preferred gauge rose more gradually; critics at the time argued the Fed was behind the curve partly because it anchored to the cooler measure. Now the situation has flipped: core PCE's jump to a three-year high is the hotter signal, and because the Fed has publicly committed to targeting PCE specifically, it has little room to wave this release away as a CPI-only quirk.",
-      "That institutional commitment is exactly why Kalshi and CME FedWatch odds jumped so sharply on one PCE release rather than drifting gradually \u2014 traders know the Fed can't credibly discount its own chosen metric the way it might discount a hot CPI print with an unusual rent component. Going into January's meeting, the number to watch is whether December's CPI, due before the FOMC decision, confirms the PCE-implied acceleration or shows the more typical gap between the two series. If CPI runs cool relative to PCE, the hike becomes a harder sell internally; if the two gauges converge hot, Warsh's Fed has almost no basis left to hold rates, and the 85% currently priced could push toward near-certainty."
+      "Today's commodities story looks like a contradiction at first glance: WTI slid another 1.12% to roughly $80 even as tanker attacks in the Strait of Hormuz and Houthi strikes on Saudi facilities kept happening. If oil pricing simply tracked the count of attack headlines, this would make no sense. But oil markets have been pricing two separate, partly offsetting forces all year — a geopolitical risk premium tied to the Gulf conflict and a fundamentals-driven discount tied to expectations of a 2027 supply glut — and right now the second force is winning. Understanding how those two layers interact explains both the apparent contradiction and where crude heads next.",
+      "The risk premium is a probability-weighted bet on disruption to actual shipped barrels, not a count of incidents: traders price in the odds that an attack closes a shipping lane or destroys cargo, discounted by how likely that outcome really is given current naval escorts, insurance coverage and restored flow rates. That premium shows up most visibly in war-risk insurance rates and in the futures curve's shape — a steep backwardation (near-term prices well above future ones) signals traders expect today's tightness to ease, while contango signals an expected glut. The fundamentals side is built from OPEC+'s decisions to unwind production cuts, non-OPEC supply growth from producers like the U.S. and Brazil, and demand forecasts from the IEA and EIA. When forecasters collectively expect 2027 supply to outgrow demand, that discount gets priced in months ahead of the actual oversupply showing up in inventory data.",
+      "What's easy to miss is that the risk premium decays much faster than the fundamentals story, because a single attack's expected value fades once markets see whether flows actually get disrupted, while a supply-demand imbalance takes quarters to resolve and gets re-confirmed data release after data release. That's exactly why oil could spike to $116 during the worst of the US-Israel-Iran conflict earlier in 2026 and then grind back down to four-month lows by December — the acute risk premium spiked and decayed in weeks, while the oversupply narrative built steadily underneath it and never went away. Crude is still up more than 40% year-to-date, proof the risk premium hasn't vanished, but the trend has been fundamentals reasserting themselves as flow-restoration claims near 80% of normal reduce how much disruption-risk traders are willing to price.",
+      "For today's setup, this matters directly for the Fed story in this brief: falling oil is disinflationary, feeding into the energy components of both CPI and PCE just as the Fed weighs an 88%-priced January hike against a 3.4% core PCE reading. If oversupply keeps winning out over Gulf risk, cheaper crude could be one of the few forces working against the sticky-inflation narrative heading into December's CPI print. The data to watch isn't the next attack headline — it's EIA's weekly inventory builds and OPEC+'s upcoming production decision, since those numbers will show whether the fundamentals discount keeps deepening or whether a genuine supply disruption finally forces the risk premium back to the surface."
     ]
   }
 }
