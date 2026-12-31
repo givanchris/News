@@ -1,81 +1,67 @@
 {
-  "lastUpdated": "2026-12-31T17:30:02-06:00",
-  "storiesPublishedAt": "2026-12-30T16:30:00-07:00",
+  "lastUpdated": "2026-12-31T16:30:00-07:00",
+  "storiesPublishedAt": "2026-12-31T16:30:00-07:00",
   "market": {
-    "sp500": {
-      "price": "7266",
-      "change": "-0.90%",
-      "dir": "down"
-    },
-    "nasdaq": {
-      "price": "27264",
-      "change": "-1.04%",
-      "dir": "down"
-    },
-    "yield": {
-      "price": "5.20%",
-      "change": "+14 bps",
-      "dir": "down"
-    },
-    "dxy": {
-      "price": "107.45",
-      "change": "+0.42%",
-      "dir": "up"
-    }
+    "sp500":  { "price": "7,266",  "change": "-0.90%", "dir": "down" },
+    "nasdaq": { "price": "27,264", "change": "-1.04%", "dir": "down" },
+    "yield":  { "price": "5.20%",  "change": "+14 bps", "dir": "down" },
+    "wti":    { "price": "$78.40", "change": "-1.3%",  "dir": "down" },
+    "gold":   { "price": "$3,540", "change": "-0.6%",  "dir": "down" },
+    "dxy":    { "price": "107.45", "change": "+0.42%", "dir": "up" }
   },
   "stories": [
     {
-      "cat": "CENTRAL BANKS",
-      "headline": "FOMC MINUTES SHOW 'ALMOST ALL' OFFICIALS BACKING MORE HIKES, TWO WANTED 50 BPS IN DECEMBER",
-      "body": "Minutes from the December 8-9 meeting, released Wednesday, showed nearly every FOMC participant expects further rate increases in 2027, with two officials saying they would have supported a 50-basis-point hike instead of the 25-point move to 4.00%-4.25% the committee actually delivered on a 12-0 vote; futures markets now price an 85-90% chance of another quarter-point hike at the January 27 meeting.",
-      "explain": "The minutes matter more than usual because the December dot plot was unusually hawkish on its own: of the 18 officials who submitted forecasts, nine see two more quarter-point hikes in 2027 and eight see three, pushing the fed funds rate toward 4.75%-5.25% by year-end. Two officials wanting 50 basis points in December \u2014 a move the committee didn't take \u2014 signals the hawkish wing has more room to push in January than the 25bp outcome alone suggests. That combination is why equities fell for a third straight session Wednesday: a hawkish minutes read raises the discount rate applied to future cash flows at the same time it raises the bar for any dovish surprise."
-    },
-    {
       "cat": "MARKETS",
-      "headline": "S&P 500 FALLS FOR THIRD STRAIGHT SESSION, DROPS 0.84% TO 7,331 AS MEGA-CAP TECH LEADS LOSSES",
-      "body": "The S&P 500 slid 61.96 points, or 0.84%, to 7,331.44 and the Dow dropped roughly 1%, with about 86% of S&P 500 constituents closing lower as Nvidia, Meta and Alphabet led the selling after the hawkish FOMC minutes; the Nasdaq 100 fell 0.72% to roughly 27,555.",
-      "explain": "Breadth this weak \u2014 86% of the index down on the day \u2014 shows the selling wasn't concentrated in one sector story but a broad repricing of risk assets after the minutes raised the odds of a January hike. Mega-cap tech led because those stocks carry the longest-duration cash flows in the index: a higher expected path for the fed funds rate compounds disproportionately against earnings investors expect years out, which is why Nvidia, Meta and Alphabet absorbed more of the damage than value-tilted sectors. Three consecutive down days also puts the S&P 500 on pace for its fourth straight monthly loss, the kind of momentum shift that tends to draw systematic and trend-following selling on top of the fundamental repricing."
-    },
-    {
-      "cat": "COMMODITIES",
-      "headline": "OIL SLIDES AS SURPRISE 5-MILLION-BARREL INVENTORY BUILD OVERRIDES HORMUZ ATTACK RISK",
-      "body": "WTI fell about 2.2% toward $77 and Brent dropped roughly 2.6% toward $87 after EIA data showed U.S. crude inventories rose 5 million barrels to approximately 428 million last week, even as tankers were struck near Oman and off Iraq's Al Faw coast this week and the U.S. military destroyed an Iranian sea drone it said was laying mines in the strait.",
-      "explain": "This is a clean example of physical fundamentals overriding a geopolitical risk premium: inventory data tells the market how much oil is actually reaching storage and refineries, while tanker-attack headlines only tell it about a risk that flow could be disrupted later. When the build shows supply arriving on schedule despite the attacks, traders read that as evidence the Strait of Hormuz is still functionally open for shipped volume, so the premium embedded in price shrinks even as the attack count climbs. One number flags how fragile that read is: the Strategic Petroleum Reserve fell to 255.7 million barrels, the lowest in records dating to 1982, leaving the U.S. with less of a buffer if a future build reverses sharply."
-    },
-    {
-      "cat": "COMMODITIES",
-      "headline": "GOLD NEARS ONE-MONTH LOW, ON PACE FOR WORST YEAR SINCE 2013 AS DOLLAR AND FED TIGHTENING BITE",
-      "body": "Spot gold slipped toward $3,523 an ounce Wednesday, down roughly 16% for 2026 and about 35% below its January peak near $5,595, as a firming dollar (DXY near 107) and the prospect of a January Fed hike continue to pressure the metal into year-end.",
-      "explain": "Gold has no yield of its own, so its price moves inversely with the real return available on safe assets like Treasuries \u2014 when the Fed signals more hikes, as Wednesday's minutes did, the opportunity cost of holding non-yielding gold rises and investors rotate into interest-bearing alternatives. A stronger dollar compounds that by making gold costlier for foreign buyers in their own currency, a headwind that's been building all year as the Fed hiked in both September and December. The scale of the reversal is the real story: a metal that peaked near $5,595 in January is on track to post its worst calendar year since 2013's 28% crash, showing how fast a safe-haven rally can unwind once the rate-hike narrative that ended it takes hold."
-    },
-    {
-      "cat": "GEOPOLITICS",
-      "headline": "TANKER ATTACKS CONTINUE IN HORMUZ AS IRAN RULES OUT TALKS WITHOUT SANCTIONS RELIEF",
-      "body": "Two tankers were struck near Oman on Monday and a projectile exploded near a third roughly 42 nautical miles south of Iraq's Al Faw terminal on Tuesday, the latest in a string of attacks that has persisted despite the U.S. destroying an Iranian sea drone it said was laying mines; Tehran says it won't negotiate until sanctions are lifted and the U.S. naval presence in the Gulf ends.",
-      "explain": "The market reaction is the real signal here: oil fell on the same day these attacks were reported, which only happens once traders conclude that transiting tankers are still getting through despite the strikes. That's a shift from earlier in the Hormuz campaign, when single incidents moved crude sharply because the market hadn't yet priced the attack frequency into its baseline. Iran's hardened precondition \u2014 sanctions relief and a naval drawdown before any talks \u2014 forecloses the quickest path to de-escalation, meaning the current equilibrium of frequent attacks with no confirmed flow disruption, and a fading risk premium, could hold for a while longer unless one strike actually takes a vessel or terminal offline."
+      "headline": "S&P 500, NASDAQ 100 SLIDE TO CLOSE OUT 2026 AS NVIDIA-LED TECH SELLOFF EXTENDS HOLIDAY WEAKNESS",
+      "body": "The S&P 500 fell 0.90% to 7,266 and the Nasdaq 100 dropped 1.04% to 27,264 in New Year's Eve trading, marking a fourth straight losing session; even after the late-month slide, the S&P 500 is on track to finish 2026 up roughly 6% from last year's close near 6,847.",
+      "explain": "Thin year-end volume tends to exaggerate moves because fewer participants are actively trading, so sell orders that might get absorbed calmly in October swing the index harder in the last week of December. A fourth straight down day shows institutions used the holiday lull to trim risk rather than chase a typical 'Santa Claus rally,' often a sign positioning into January is more defensive than headline levels suggest. A roughly 6% annual gain, down from double-digit year-to-date readings as recently as late December, shows how fast one month of selling can erase a large share of a year's returns."
     },
     {
       "cat": "EARNINGS",
-      "headline": "ANTHROPIC'S NEXT LOCKUP WAVE HITS JANUARY 5, FOLLOWING FIRST 303-MILLION-SHARE RELEASE THAT CLEARED WITHOUT A SELLOFF",
-      "body": "Anthropic's December 15 lockup expiration freed roughly 303 million shares without triggering a selloff, and the next release of similar size lands January 5, followed by releases of up to 353 million shares on January 19 and February 2 \u2014 putting more than 1 billion additional shares within reach of the market inside five weeks.",
-      "explain": "December 15 clearing calmly is a meaningful data point because it suggests large anchor holders are choosing to hold rather than monetize, even with the stock trading near record highs; that discipline removed one of the bigger overhangs the market had been pricing since the November IPO. January 5, January 19 and February 2 will each retest that discipline as cumulative unlocked supply roughly triples versus mid-December, with no comparable mechanical demand, like the index-inclusion buying the stock got earlier, to offset it this time. The real stress test still comes after Anthropic's first earnings report as a public company, when roughly 1.7 billion more shares become eligible \u2014 making each near-term date a preview of how anchor holders behave under less scrutiny than a first earnings print would bring."
+      "headline": "NVIDIA SLIDES TOWARD 2026 LOW AS JENSEN HUANG SCANDAL FALLOUT DRAGS STOCK DOWN ROUGHLY 24% FOR THE YEAR",
+      "body": "Nvidia shares have fallen more than 40% from their October 6 peak near $239 to around $142, erasing nearly a quarter of the stock's value for 2026, as CEO Jensen Huang's affair scandal, a disastrous congressional testimony, and a delayed SEC quarterly filing keep institutional investors on the sidelines.",
+      "explain": "Nvidia carries enough weight in both the S&P 500 and Nasdaq 100 that its reversal, from AI-boom market leader to governance headline, shows up directly in index-level declines even when most other constituents are flat. The SEC filing delay compounds the damage because a late quarterly report introduces real uncertainty about reported numbers, which markets price as risk until the filing clears. The bigger issue for valuation is the absence of a clear succession plan: investors who priced Nvidia on durable AI leadership now have to discount for key-person and governance risk they weren't modeling a year ago."
+    },
+    {
+      "cat": "MACRO",
+      "headline": "TREASURY CLOSES OUT 2026 WITH THIRD STRAIGHT WEAK AUCTION AS 7-YEAR NOTE TAILS, YIELDS PUSH HIGHER",
+      "body": "The Treasury's final coupon auction of 2026, a $44 billion 7-year note sale on December 29, priced at a 4.985% high yield with a below-average 2.30 bid-to-cover ratio and tailed roughly 1.5 basis points versus where-issued levels, following weak 2-year and 5-year auctions earlier the same week; the 10-year yield has since climbed roughly 14 basis points.",
+      "explain": "A 'tail' means the auction cleared at a higher yield than the market was pricing just before the sale, which only happens when dealers have to cut the price to attract enough buyers — direct evidence of softening demand for U.S. debt at the margin. Three consecutive tailing auctions in one week is a stronger signal than any single sale, because it rules out one buyer's absence and points to a broader reassessment of how much new Treasury supply the market wants to absorb heading into 2027. Rising yields off weak demand also tighten financial conditions on their own, independent of anything the Fed does, which is part of why equities sold off alongside the yield move this week."
+    },
+    {
+      "cat": "COMMODITIES",
+      "headline": "OIL HEADS FOR STEEPEST ANNUAL DROP SINCE 2020 AS SUPPLY GLUT OUTWEIGHS HORMUZ RISK PREMIUM",
+      "body": "WTI crude slipped toward $78 and Brent toward $83, both falling for a fourth straight session, as a well-supplied global market continues to override the risk premium from ongoing tanker attacks in the Strait of Hormuz, leaving both benchmarks on pace for their largest annual percentage decline since 2020.",
+      "explain": "A steepest-since-2020 annual drop stands out because 2020's crash came from a demand collapse during pandemic lockdowns, while 2026's decline is happening despite an active conflict touching the world's most important oil chokepoint — a sign non-OPEC supply growth has outpaced the disruption to Gulf shipping. That split between headline risk (tanker attacks) and physical reality (ample barrels reaching market) has played out all year, with each geopolitical headline failing to produce a durable price floor because supply kept arriving on schedule. The risk still cuts both ways into 2027: if attack frequency ever produces a confirmed, sustained drop in loaded cargoes, the glut narrative reverses fast."
+    },
+    {
+      "cat": "GEOPOLITICS",
+      "headline": "GULF SHIPPING CRISIS TOPS 250 INCIDENTS SINCE DECEMBER 1 AS IRAN TARGETS GULF-STATE OIL CARGOES",
+      "body": "Maritime intelligence trackers count more than 250 attack incidents in the Persian Gulf, Strait of Hormuz, and Gulf of Oman since December 1, including a December 16 span in which as many as eight tankers were struck in a single day, with Iran increasingly targeting vessels carrying oil produced by Gulf Arab states in retaliation for the continued U.S. blockade on Iranian exports.",
+      "explain": "The shift toward targeting Gulf-state cargoes specifically, rather than attacking indiscriminately, is a deliberate escalation: it raises the economic cost for the producers the U.S. has been counting on to backfill any Iranian shortfall, a more direct pressure point on Washington's sanctions strategy than attacking random shipping. A 250-incident tally in one month, against a backdrop of falling oil prices, tells you insurers and traders are still pricing this as contained disruption rather than existential risk to the Strait's roughly one-fifth share of global seaborne oil flow. The gap between attack frequency and price response is the thing to watch into January: it holds only as long as loaded cargoes keep clearing the strait on schedule."
+    },
+    {
+      "cat": "COMMODITIES",
+      "headline": "GOLD FALLS TO ONE-MONTH LOW, ON PACE FOR WORST YEAR SINCE 2013 AS WARSH-LED FED HOLDS HAWKISH LINE",
+      "body": "Spot gold slid to around $3,540 an ounce, its lowest level in about a month and down roughly 20% from its January peak near $5,589, as Fed Chair Kevin Warsh's Federal Reserve closes out the year still signaling a hawkish policy path heading into 2027.",
+      "explain": "Gold competes directly with yield-bearing assets, so every basis point added to the expected 2027 rate path raises the opportunity cost of holding a metal that pays no coupon, the single biggest reason it's underperformed even as Hormuz-driven geopolitical risk stayed elevated all year. Warsh took over in May pledging a smaller Fed balance sheet, which he's argued should eventually let the policy rate fall — but until that shows up in actual cuts, the market is pricing the hawkish status quo, not his longer-run framework. A worst year since 2013, itself a year the Fed was normalizing policy after an easing cycle, underscores how directly gold's returns track the rate-cut timeline rather than headline geopolitical risk."
     }
   ],
   "sports": [],
   "watchlist": [
-    "January 27, 2027 FOMC decision \u2014 markets pricing an 85-90% chance of another 25bp hike to 4.25%-4.50% after minutes showed 'almost all' officials favoring more tightening",
-    "Weekly EIA petroleum status report \u2014 crude stocks jumped 5M barrels to ~428M last week; next release will show whether Hormuz tanker attacks have begun denting actual flow",
-    "Strait of Hormuz \u2014 multiple tankers struck this week near Oman and off Iraq's Al Faw; watch for a confirmed flow disruption versus continued risk-premium fatigue",
-    "Anthropic lockup \u2014 next 303-million-share release January 5, followed by releases of up to 353 million shares on January 19 and February 2",
-    "Gold's 2026 close \u2014 tracking its worst year since 2013, down roughly 16% YTD on dollar strength and Fed tightening"
+    "January 27, 2027 FOMC decision — futures pricing an 85-90% chance of another 25bp hike after December's hawkish minutes",
+    "First Treasury coupon auctions of 2027 — watch whether 2-year, 5-year and 7-year sales keep tailing after December's weak trio",
+    "Strait of Hormuz — Gulf shipping incidents have topped 250 since December 1; watch for a confirmed, sustained drop in loaded oil cargoes rather than just attack headlines",
+    "Nvidia's delayed SEC quarterly filing — resolution could determine whether the stock stabilizes near its 2026 low around $142",
+    "Gold's 2026 close — on pace for its worst year since 2013, down roughly 20% from January's record near $5,589"
   ],
   "deepDive": {
-    "title": "Inventory Data vs. Risk Premium: Why Oil Fell on a Day Tankers Got Hit",
+    "title": "Why a Treasury Auction 'Tail' Moves Markets: Reading December's Weak Debt Sales",
     "content": [
-      "Today's oddest moment is the clearest teaching example in the brief: oil dropped nearly 3% on a day two more tankers were struck in the Strait of Hormuz. Markets had been pricing headline risk from the attacks all week, but a single data point \u2014 Wednesday's EIA report showing a 5-million-barrel inventory build \u2014 outweighed it. That mismatch is worth sitting with, because it forces a distinction most financial news glosses over: a commodity price embeds both a risk premium for what might happen to supply and a fundamentals signal for what is actually happening to it. Today showed which one wins when the two disagree.",
-      "Oil's price is built from the physical balance of supply and demand, and the EIA's weekly Petroleum Status Report is the most trusted weekly measure of that balance: it tracks commercial crude stocks, refinery inputs, and net imports and exports, compiled from reports refiners and pipeline operators are required to file. A build means more crude arrived into storage than was consumed that week \u2014 the opposite of what a real Hormuz disruption should produce, since roughly a fifth of global seaborne oil transits that strait. Risk premium works differently, more like insurance: traders bid up price for protection against a future event, independent of whether oil is actually short today. When the inventory data says this week's flow is intact, the premium for a disruption that hasn't materialized gets marked down, even as the attacks themselves grow more frequent.",
-      "History cuts both ways on this. During Russia's invasion of Ukraine, sanctions fears pushed Brent above $130 in March 2022 on pure risk premium before actual export disruption caught up, then crude fell back into the $90s within months once flows normalized despite the war continuing. The opposite failure happened in 2014-2015: oil crashed from over $100 to near $30 even as OPEC talked up supply discipline, because U.S. shale kept adding barrels to storage every week regardless of the rhetoric. The lesson in both directions is the same \u2014 headlines move price fast but temporarily, while inventory data is slower but eventually re-anchors it, which is why professional desks weight weekly EIA and API prints more heavily than any single geopolitical headline, however dramatic it looks.",
-      "For a Fed that just used Wednesday's hawkish minutes to signal more hikes ahead, falling oil is one of the few disinflationary forces working in the other direction \u2014 energy costs feed directly into headline CPI and indirectly into core through transport and input costs. If the inventory build holds and Hormuz risk premium keeps fading, that gives the Fed one less reason to worry about energy-driven inflation even with core PCE running at 3.4%. But if a future attack actually disrupts flow and the next EIA report shows a drawdown instead of a build, oil could reprice sharply higher and complicate the exact rate path the minutes just laid out \u2014 making next week's inventory data as important to watch as any Fed speaker."
+      "Today's brief has an unusual thread running through it: a 10-year yield up 14 basis points, equities sliding for a fourth straight session, and a Treasury Department that just closed out 2026 with three consecutive tailing auctions. That sequence isn't a coincidence. The bond market's plumbing — specifically how the government sells debt and how buyers respond — is one of the more mechanical corners of finance that nonetheless drives nearly everything else: equity discount rates, mortgage pricing, even gold's opportunity cost. Understanding what actually happens inside a Treasury auction, and why a 'tail' is a meaningful signal rather than a technical footnote, explains why this week's debt sales rippled across asset classes that have nothing obviously to do with government bonds.",
+      "Each Treasury auction works as a modified Dutch auction: the government announces a size, say $44 billion in 7-year notes, and takes bids from primary dealers, institutions, and foreign buyers up until a deadline. Every winning bidder pays the same 'high yield,' the rate at which the entire offering just clears. Right before the auction, the security trades 'when-issued,' establishing an implied fair-value yield. If the auction's actual high yield comes in higher than that when-issued level, the sale is said to 'tail' — the Treasury had to pay up to move the full amount. A low bid-to-cover ratio, December 29's 7-year sale drew just 2.30 times coverage, below its recent average, tells the same story: not enough demand showed up at the price the market expected.",
+      "What most people miss is that primary dealers exist specifically to absorb what the public doesn't buy, so a tail isn't really about the auction failing; it's about the cost of that backstop. When dealers are forced to take down an unusually large share of an issue, as happened repeatedly in 2023 amid the post-debt-ceiling Treasury refunding surge, they typically demand a higher yield to compensate for the balance-sheet risk, and that higher yield persists in the secondary market for days afterward. December 2026's pattern — three straight tails across 2-year, 5-year, and 7-year maturities in one week — is a breadth signal: not one maturity bucket losing favor, which would point to a narrow technical issue, but a broad repricing of how much new supply the market will absorb without a yield concession.",
+      "For Chair Warsh's Fed, weak auctions complicate the policy conversation heading into 2027: rising yields driven by a supply-demand imbalance in the bond market tighten financial conditions on their own, doing some of the Fed's work without a rate decision, but they can also signal investors want more compensation for holding long-duration government debt amid persistent deficits. That's the same force pressuring gold lower — higher real yields raise the opportunity cost of a non-yielding asset — and weighing on high-multiple tech stocks like Nvidia, whose valuations are most sensitive to the discount rate. Watching the first auction calendar of 2027 for whether tails persist will say more about where yields are headed than any single Fed speech."
     ]
   }
 }
